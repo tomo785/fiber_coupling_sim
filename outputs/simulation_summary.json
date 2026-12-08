@@ -1,0 +1,31 @@
+{
+  "wavelength_nm": 1550,
+  "ld_waist_um": {
+    "fast_x": 1.2,
+    "slow_y": 2.0
+  },
+  "smf28_mfd_um": 10.4,
+  "focal_length_mm": 2.0,
+  "optimal_magnification": 3.357,
+  "d1_mm": 2.5958,
+  "d2_mm": 8.7128,
+  "focused_spot_um": {
+    "wx": 4.028,
+    "wy": 6.713
+  },
+  "max_coupling_efficiency_pct": 93.75,
+  "min_insertion_loss_db": 0.28,
+  "analytical_vs_2d_numerical_max_abs_err": 1.554e-15,
+  "tolerance_1db": {
+    "dx_um": 2.23,
+    "dy_um": 2.88,
+    "dz_um": 54.66,
+    "tx_deg": 3.01,
+    "ty_deg": 2.33
+  },
+  "monte_carlo_n": 2000,
+  "yield_threshold_pct": 70.0,
+  "yield_before_pct": 63.8,
+  "yield_after_pct": 99.9,
+  "elapsed_seconds": 1.44
+}
